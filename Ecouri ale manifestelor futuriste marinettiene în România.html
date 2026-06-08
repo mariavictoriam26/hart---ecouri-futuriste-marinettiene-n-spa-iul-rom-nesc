@@ -1,0 +1,238 @@
+
+<style>
+  * { box-sizing: border-box; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); padding: 1.25rem; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 500; padding: 2px 8px; border-radius: 4px; }
+  .badge-resist  { background: #EDE9E3; color: #6B5F52; }
+  .badge-mix     { background: #E8E6F6; color: #4A4580; }
+  .badge-adopt   { background: #E0F2EC; color: #2E7060; }
+  .badge-radical { background: #FEF5E4; color: #8A6020; }
+  .badge-apex    { background: #FDE8E2; color: #8A3820; }
+  .node-btn { cursor: pointer; }
+  .node-btn:hover rect { opacity: 0.82; }
+  .legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 4px; vertical-align: middle; }
+  .legend-row { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--color-text-secondary); }
+  #detail-panel button { font-size: 12px; }
+</style>
+
+<div style="border-left: 3px solid #A9A4D4; padding-left: 10px; margin-bottom: 0.75rem;">
+  <div style="font-size: 13px; font-weight: 500; color: var(--color-text-primary);">Receptarea futurismului marinettian în România</div>
+  <div style="font-size: 11px; color: var(--color-text-secondary); margin-top: 2px; line-height: 1.5;">Hartă cronologică și tematică · 1909–1927 · Clic pe fiecare revistă pentru detalii</div>
+  <div style="font-size: 10px; color: var(--color-text-tertiary); margin-top: 3px;">Maria-Victoria Moisil · Curente artistice, programe și manifeste literare din sec. XX · Lect. univ. dr. Andra Cozlean · UBB, Facultatea de Litere, 2025–2026</div>
+</div>
+
+<div style="display:flex;align-items:flex-start;justify-content:space-between;margin-bottom:0.6rem;flex-wrap:wrap;gap:6px;">
+  <div style="font-size:10px;color:var(--color-text-tertiary);max-width:360px;line-height:1.6;">
+    Sursă teoretică: Emilia Drogoreanu, <em>Influențe ale futurismului italian asupra avangardei românești. Sincronie și specificitate</em>, Ed. Paralela 45, Pitești, 2004, pp. 26–28<br>
+    Punct de plecare: Will Gompertz, <em>O istorie a artei moderne</em>, Ed. Polirom, Iași, 2014, p. 135
+  </div>
+  <div style="display:flex;flex-direction:column;gap:3px;align-items:flex-end;">
+    <div class="legend-row"><span class="legend-dot" style="background:#C8C2B8;"></span>Distanțare critică</div>
+    <div class="legend-row"><span class="legend-dot" style="background:#B8B3DC;"></span>Recepție mixtă</div>
+    <div class="legend-row"><span class="legend-dot" style="background:#8ECFB8;"></span>Asumare selectivă</div>
+    <div class="legend-row"><span class="legend-dot" style="background:#F2D49A;"></span>Radicalizare retorică</div>
+    <div class="legend-row"><span class="legend-dot" style="background:#F2A98A;"></span>Apogeu experimental</div>
+  </div>
+</div>
+
+<svg width="100%" viewBox="0 0 680 430" role="img">
+  <title>Receptarea futurismului marinettian în România — axă cronologică 1909–1927</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-sm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- Axa principală -->
+  <line x1="40" y1="202" x2="648" y2="202" stroke="#B0ABCC" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- Etapa I bracket -->
+  <line x1="62" y1="194" x2="62" y2="189" stroke="#C0BAB0" stroke-width="0.5"/>
+  <line x1="62" y1="189" x2="195" y2="189" stroke="#C0BAB0" stroke-width="0.5"/>
+  <line x1="195" y1="189" x2="195" y2="194" stroke="#C0BAB0" stroke-width="0.5"/>
+  <text x="128" y="185" text-anchor="middle" font-size="9" fill="#A09890" font-family="Arial, sans-serif">Etapa I · traducere și ezitare</text>
+
+  <!-- Etapa II bracket -->
+  <line x1="213" y1="194" x2="213" y2="189" stroke="#A9A4D4" stroke-width="0.5"/>
+  <line x1="213" y1="189" x2="632" y2="189" stroke="#A9A4D4" stroke-width="0.5"/>
+  <line x1="632" y1="189" x2="632" y2="194" stroke="#A9A4D4" stroke-width="0.5"/>
+  <text x="422" y="185" text-anchor="middle" font-size="9" fill="#7F7AAA" font-family="Arial, sans-serif">Etapa a II-a · receptare întârziată și asumare creativă</text>
+
+  <!-- separator etape -->
+  <line x1="204" y1="172" x2="204" y2="395" stroke="#D8D4CC" stroke-width="0.5" stroke-dasharray="3 4"/>
+
+  <!-- TICK-URI -->
+  <line x1="80"  y1="195" x2="80"  y2="209" stroke="#A09890" stroke-width="1.5"/>
+  <text x="80"   y="222" text-anchor="middle" font-size="10" fill="#A09890" font-family="Arial, sans-serif">1909</text>
+
+  <line x1="330" y1="195" x2="330" y2="209" stroke="#A09890" stroke-width="1.5"/>
+  <text x="330"  y="222" text-anchor="middle" font-size="10" fill="#A09890" font-family="Arial, sans-serif">1922–1924</text>
+
+  <line x1="450" y1="195" x2="450" y2="209" stroke="#A09890" stroke-width="1.5"/>
+  <text x="450"  y="222" text-anchor="middle" font-size="10" fill="#A09890" font-family="Arial, sans-serif">oct. 1924</text>
+
+  <line x1="515" y1="195" x2="515" y2="209" stroke="#A09890" stroke-width="1.5"/>
+  <text x="515"  y="222" text-anchor="middle" font-size="10" fill="#A09890" font-family="Arial, sans-serif">dec. 1924</text>
+
+  <line x1="608" y1="195" x2="608" y2="209" stroke="#A09890" stroke-width="1.5"/>
+  <text x="608"  y="222" text-anchor="middle" font-size="10" fill="#A09890" font-family="Arial, sans-serif">apr. 1927</text>
+
+  <!-- BARA TEMPERATURĂ -->
+  <text x="40" y="244" font-size="8.5" fill="#B0A898" font-family="Arial, sans-serif">intensitate receptare →</text>
+  <rect x="40"  y="248" width="88"  height="6" rx="2" fill="#C8C2B8"/>
+  <rect x="133" y="248" width="100" height="6" rx="2" fill="#B8B3DC"/>
+  <rect x="238" y="248" width="145" height="6" rx="2" fill="#8ECFB8"/>
+  <rect x="388" y="248" width="108" height="6" rx="2" fill="#F2D49A"/>
+  <rect x="501" y="248" width="159" height="6" rx="2" fill="#F2A98A"/>
+
+  <!-- ══ CARD 1: Democrația — SUS ══ -->
+  <line x1="80" y1="195" x2="80" y2="133" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  <g class="node-btn" onclick="showDetail('democratia')">
+    <rect x="18" y="57" width="128" height="74" rx="8" fill="#EDE9E3" stroke="#C8C2B8" stroke-width="1"/>
+    <text x="82" y="78"  text-anchor="middle" font-size="12" font-weight="700" fill="#4A3F35" font-family="Arial, sans-serif">Democrația</text>
+    <text x="82" y="93"  text-anchor="middle" font-size="10" fill="#7A6E64" font-family="Arial, sans-serif">Anul I, nr. 19</text>
+    <text x="82" y="106" text-anchor="middle" font-size="10" fill="#7A6E64" font-family="Arial, sans-serif">20 feb. 1909</text>
+    <text x="82" y="120" text-anchor="middle" font-size="9"  fill="#7A6E64" font-family="Arial, sans-serif">Manifest + Drăgănescu</text>
+  </g>
+
+  <!-- ══ CARD 2: Contimporanul — SUS ══ -->
+  <line x1="330" y1="195" x2="330" y2="133" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  <g class="node-btn" onclick="showDetail('contimporanul')">
+    <rect x="266" y="57" width="128" height="74" rx="8" fill="#E8E6F6" stroke="#B8B3DC" stroke-width="1"/>
+    <text x="330" y="78"  text-anchor="middle" font-size="12" font-weight="700" fill="#2E2A5A" font-family="Arial, sans-serif">Contimporanul</text>
+    <text x="330" y="93"  text-anchor="middle" font-size="10" fill="#4A4580" font-family="Arial, sans-serif">1922–1930</text>
+    <text x="330" y="106" text-anchor="middle" font-size="9.5" fill="#4A4580" font-family="Arial, sans-serif">Vinea &amp; Iancu</text>
+    <text x="330" y="120" text-anchor="middle" font-size="9"  fill="#4A4580" font-family="Arial, sans-serif">Manifest activist</text>
+  </g>
+
+  <!-- ══ CARD 3: 75 HP — SUS ══ -->
+  <line x1="450" y1="195" x2="450" y2="133" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  <g class="node-btn" onclick="showDetail('75hp')">
+    <rect x="386" y="57" width="128" height="74" rx="8" fill="#FDE8E2" stroke="#F2A98A" stroke-width="1"/>
+    <text x="450" y="78"  text-anchor="middle" font-size="13" font-weight="700" fill="#6A2A18" font-family="Arial, sans-serif">75 HP</text>
+    <text x="450" y="93"  text-anchor="middle" font-size="10" fill="#8A3820" font-family="Arial, sans-serif">oct. 1924 · ed. unică</text>
+    <text x="450" y="106" text-anchor="middle" font-size="9.5" fill="#8A3820" font-family="Arial, sans-serif">Brauner &amp; Voronca</text>
+    <text x="450" y="120" text-anchor="middle" font-size="9"  fill="#8A3820" font-family="Arial, sans-serif">Aviograma · Metaloid</text>
+  </g>
+
+  <!-- ══ CARD 4: Punct — JOS ══ -->
+  <line x1="515" y1="209" x2="515" y2="272" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  <g class="node-btn" onclick="showDetail('punct')">
+    <rect x="451" y="274" width="128" height="74" rx="8" fill="#FEF5E4" stroke="#F2D49A" stroke-width="1"/>
+    <text x="515" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#5A3A0A" font-family="Arial, sans-serif">Punct</text>
+    <text x="515" y="310" text-anchor="middle" font-size="10" fill="#8A6020" font-family="Arial, sans-serif">dec. 1924</text>
+    <text x="515" y="323" text-anchor="middle" font-size="9.5" fill="#8A6020" font-family="Arial, sans-serif">Cosma · Callimachi</text>
+    <text x="515" y="337" text-anchor="middle" font-size="9"  fill="#8A6020" font-family="Arial, sans-serif">Stephan Roll: Film, Yost</text>
+  </g>
+
+  <!-- ══ CARD 5: Integral — JOS ══ -->
+  <line x1="608" y1="209" x2="608" y2="272" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="3 3"/>
+  <g class="node-btn" onclick="showDetail('integral')">
+    <rect x="544" y="274" width="128" height="74" rx="8" fill="#E0F2EC" stroke="#8ECFB8" stroke-width="1"/>
+    <text x="608" y="295" text-anchor="middle" font-size="12" font-weight="700" fill="#1A4A3A" font-family="Arial, sans-serif">Integral nr. 12</text>
+    <text x="608" y="310" text-anchor="middle" font-size="10" fill="#2E7060" font-family="Arial, sans-serif">apr. 1927</text>
+    <text x="608" y="323" text-anchor="middle" font-size="9.5" fill="#2E7060" font-family="Arial, sans-serif">Număr dedicat</text>
+    <text x="608" y="337" text-anchor="middle" font-size="9"  fill="#2E7060" font-family="Arial, sans-serif">Roll · Cosma · Prampolini</text>
+  </g>
+
+  <!-- bare intensitate sub carduri sus -->
+  <rect x="40"  y="268" width="80" height="5" rx="2" fill="#C8C2B8"/>
+  <text x="80"  y="283" text-anchor="middle" font-size="8.5" fill="#A09890" font-family="Arial, sans-serif">distanțare</text>
+  <rect x="290" y="268" width="80" height="5" rx="2" fill="#B8B3DC"/>
+  <text x="330" y="283" text-anchor="middle" font-size="8.5" fill="#A09890" font-family="Arial, sans-serif">recepție mixtă</text>
+  <rect x="410" y="268" width="80" height="5" rx="2" fill="#F2A98A"/>
+  <text x="450" y="283" text-anchor="middle" font-size="8.5" fill="#A09890" font-family="Arial, sans-serif">apogeu</text>
+
+  <!-- bare intensitate sub carduri jos -->
+  <rect x="451" y="358" width="80" height="5" rx="2" fill="#F2D49A"/>
+  <text x="491" y="373" text-anchor="middle" font-size="8.5" fill="#A09890" font-family="Arial, sans-serif">radicalizare</text>
+  <rect x="564" y="358" width="80" height="5" rx="2" fill="#8ECFB8"/>
+  <text x="604" y="373" text-anchor="middle" font-size="8.5" fill="#A09890" font-family="Arial, sans-serif">asumare selectivă</text>
+
+  <!-- Stephan Roll — autor-punte -->
+  <rect x="18" y="274" width="210" height="52" rx="6" fill="#F5F3EF" stroke="#D8D4CC" stroke-width="0.5"/>
+  <text x="123" y="292" text-anchor="middle" font-size="9.5" font-weight="600" fill="#4A3F35" font-family="Arial, sans-serif">Stephan Roll — autor-punte</text>
+  <text x="123" y="307" text-anchor="middle" font-size="8.5" fill="#7A6E64" font-family="Arial, sans-serif">prezent în Integral, Punct și 75 HP</text>
+  <text x="123" y="320" text-anchor="middle" font-size="8" fill="#A09890" font-family="Arial, sans-serif" font-style="italic">„violența în artă = idealul futurist" · Drogoreanu, p. 143</text>
+
+  <!-- linii punctate Roll -->
+  <line x1="190" y1="285" x2="451" y2="303" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="2 2" marker-end="url(#arr-sm)"/>
+  <line x1="175" y1="285" x2="395" y2="113" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="2 2" marker-end="url(#arr-sm)"/>
+  <line x1="210" y1="295" x2="544" y2="305" stroke="#D4CEC8" stroke-width="0.5" stroke-dasharray="2 2" marker-end="url(#arr-sm)"/>
+
+  <!-- notă metodologică -->
+  <text x="18" y="408" font-size="8" fill="#B0A898" font-family="Arial, sans-serif" font-style="italic">Clasificare după Emilia Drogoreanu, op. cit., pp. 26–28. Două etape de receptare: (I) traducere și ezitare; (II) receptare întârziată și asumare creativă.</text>
+</svg>
+
+<!-- Detail panel -->
+<div id="detail-panel" class="card" style="margin-top:0.75rem;display:none;">
+  <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:0.5rem;flex-wrap:wrap;gap:6px;">
+    <span id="detail-title" style="font-size:13px;font-weight:500;color:var(--color-text-primary);"></span>
+    <span id="detail-badge" class="badge"></span>
+  </div>
+  <div id="detail-source" style="font-size:11px;color:var(--color-text-tertiary);margin-bottom:0.5rem;font-style:italic;"></div>
+  <div id="detail-body" style="font-size:12.5px;color:var(--color-text-secondary);line-height:1.65;"></div>
+  <div style="margin-top:0.6rem;display:flex;gap:8px;flex-wrap:wrap;" id="detail-actions"></div>
+</div>
+
+<script>
+const data = {
+  democratia: {
+    title: 'Democrația — Anul I, nr. 19, 20 februarie 1909, pp. 2–7',
+    badge: 'distanțare critică', badgeClass: 'badge-resist',
+    source: 'Șchiopu, Michaela, „Ecouri și opinii despre futurism în periodicele românești ale vremii", în Revista de istorie și teorie literară, nr. 4, 1977, p. 598.',
+    body: 'Prima publicare a manifestului futurist în spațiul românesc, în proximitate temporală cu <em>Le Figaro</em> (Paris). Textul este însoțit de portretul lui F.T. Marinetti realizat de pictorul Grandi. Redacția consemnează primiri din revista <em>Poesia</em>, iar <em>Biblioteca modernă</em> (nr. 11/1909) reproduce integral materialele: Marinetti e menționat drept „cunoscut în toate țările latine".<br><br>Răspunsul lui <strong>Mihail Drăgănescu</strong> (pp. 6–7) exprimă ambivalența românească: fascinație față de potențialul modernizator și respingere fermă a dimensiunii violente: <em>„voi! care iubiți libertatea absolută, progresele civilizației moderne, oare nu-i veți răpi frumusețea și independența ei? Silind caracterele a primi noua voastră școală care cântă răsboiul, cruzimea, ura, imoralitatea, nedreptatea și anarhia?"</em><br><br>Drăgănescu apreciază că societatea românească nu este pregătită pentru asemenea „mișcări violente". Această poziție anticipează constanta receptării autohtone: fascinație pentru dinamism, contrabalansată de reflecție critică asupra riscurilor dezumanizării.',
+    prompt: 'Explică-mi mai detaliat reacția lui Mihail Drăgănescu la manifestul futurist marinettian din 1909'
+  },
+  contimporanul: {
+    title: 'Contimporanul — 1922–1930 (Ion Vinea & Marcel Iancu)',
+    badge: 'recepție mixtă', badgeClass: 'badge-mix',
+    source: 'Vinea, Ion, Manifest activist către tinerime, în „Contimporanul", Anul III, nr. 46, mai 1924, p. 10. / Cernat, Paul, Contimporanul; Istoria unei reviste de avangardă, ICR, București, 2007.',
+    body: '<strong>Nr. 46, mai 1924, p. 10:</strong> <em>Manifest activist către tinerime</em> reia, într-o cheie autohtonă, retorica marinettienă: spiritul „violent", renunțarea la trecut, verbul „vrem" repetat obsesiv, apelul la modernizare și mecanizarea vieții. Același număr integrează pictura lui Enrico Prampolini — <em>Tarantella, construcție dinamică</em> — alături de poezii de Vinea, Callimachi și Tzara.<br><br><strong>Nr. 45, apr. 1924, p. 8:</strong> succesul teatrului futurist al lui Marinetti în Italia (Prampolini, Depero, Cangiullo); mențiunea legăturii futurism–fascism, fără adeziune.<br><br><strong>Nr. 59, 28 mai 1925, p. 11:</strong> simfonie futuristă la Moscova; expoziție internațională NY cu Prampolini și Malipiero; analiza lui Gino Gori asupra teatrului sintetic futurist.<br><br>Ecouri propagate ulterior spre <em>Integral</em>.',
+    prompt: 'Care sunt elementele comune și diferențele dintre Manifestul activist din Contimporanul și manifestul lui Marinetti?'
+  },
+  '75hp': {
+    title: '75 HP — octombrie 1924 (Victor Brauner & Ilarie Voronca)',
+    badge: 'apogeu experimental', badgeClass: 'badge-apex',
+    source: 'Voronca, Ilarie, Aviograma, în „75 HP", octombrie 1924, pp. 3–4. / Roll, Stephan, Metaloid, în Idem, p. 6. / Drogoreanu, op. cit., p. 195.',
+    body: 'Ediție unică, moment culminant al experimentalismului avangardist românesc. Titlul — 75 cai putere — transferă energia motorului în câmpul creației: omagiu adus cultului vitezei marinettian.<br><br><strong>Aviograma</strong> (pp. 3–4, Voronca): conținut dadaisto-futurist; contestă imitația (<em>„artistul nu imită"</em>), proclamă invenția (<em>„inventează arta surpriză"</em>); simboluri ale vitezei: „hermetic somnul locomotivei", „dactilo-cinematograf".<br><br><strong>Metaloid</strong> (p. 6, Stephan Roll): <em>„artere de magnet / sânge / respirație / viață ruptă din fuse / oțel"</em> — fuziune biologie–mecanică; „una dintre producțiile cele mai acuzat futuriste" (Drogoreanu, p. 195). Din perspectivă filosofică, imaginarul poate fi pus în relație cu vitalismul lui Henri Bergson și cu noțiunea de <em>élan vital</em>: Marinetti a transformat vitalismul bergsonian într-un cult al mașinii; avangarda românească păstrează tensiunea dintre elanul organic și rigiditatea mecanică, evitând extrema italiană.',
+    prompt: 'De ce 75 HP este considerată apogeul experimental al avangardei românești cu ecouri futuriste marinettiene?'
+  },
+  punct: {
+    title: 'Punct — dec. 1924 – ian. 1925',
+    badge: 'radicalizare retorică', badgeClass: 'badge-radical',
+    source: 'Cosma, Mihail, în „Punct", Anul I, nr. 3, 6 dec. 1924, p. 4. / Callimachi, Scarlat, în „Punct", Anul I, nr. 4, 13 dec. 1924, p. 1. / Drogoreanu, op. cit., p. 143.',
+    body: '<strong>Nr. 3, 6 dec. 1924 (Mihail Cosma):</strong> pledoarie pentru redefinirea spațiului teatral în acord cu ritmul modern: <em>„vrem: scena-bord de avion pană ce motor: ring de box: stadion de footing [...] Nu mai vrem tutela degenerată a mascalzzonilor cu lavaliera și serenada în Surdină"</em>. Teatrul — loc al energiei și al vitezei, nu al contemplației.<br><br><strong>Nr. 4, 13 dec. 1924 (Scarlat Callimachi):</strong> radicalizare explicită, în directă consonanță cu iconoclasmul marinettian: <em>„Am rupt orice legătură cu arta trecutului, căci secolul nostru de emoții puternice și fulgerătoare are nevoie de forme noi [...] Trebuie să distrugem, cu riscul violențelor și exagerațiunilor inerente unei revoluții — fie ea și în artă — toate creațiile submediocre."</em> Contrast puternic cu prudența lui Drăgănescu (1909).<br><br><strong>Nr. 10–11, ian. 1925 (Stephan Roll):</strong> <em>Film</em> și <em>Yost</em> — mecanizarea realității ca element structurant: <em>„Fabrici fumează țigări Huyfear"</em>. „Violența în artă este idealul futurist care a avut cele mai vii ecouri în opera sa" (Drogoreanu, p. 143).',
+    prompt: 'Cum se radicalizează retorica lui Callimachi față de modelul futurist marinettian și față de Drăgănescu?'
+  },
+  integral: {
+    title: 'Integral — Anul III, nr. 12, aprilie 1927',
+    badge: 'asumare selectivă', badgeClass: 'badge-adopt',
+    source: 'Roll, Stephan, poem ded. lui Marinetti, în „Integral", Anul III, nr. 12, apr. 1927, p. 1. / Cosma, Ernest, ibid., p. 5. / Drogoreanu, op. cit., pp. 26–28.',
+    body: 'Număr integral dedicat futurismului — gest explicit de consacrare. Prima pagină: lista reprezentanților italieni (G. Tannelli, Fortunato Depero, Enrico Prampolini, Fedele Azari, Giacomo Balla, F.T. Marinetti, Russolo, Cassavola...) cu fotografie de grup.<br><br><strong>Stephan Roll</strong> (p. 1, poem dedicat lui Marinetti): <em>„globul asudând sub locomotive / fruntea desfăcută în viteză"</em>; imaginar al civilizației industriale — sky-scrapers, Turn Eiffel, submarin, trenuri; imagini violente și hiperbolic dinamice (<em>„trup ciclon desființând orașele de smeură"</em>). Alături — statuia lui Marinetti realizată de Prampolini.<br><br><strong>Ernest Cosma</strong> (p. 5): analiză admirativă și echilibrată, scrisă ea însăși în stil futurist: <em>„cuvintele magiei marinettiene — semicerc și revolver — îmbracă mănuși de box pentru a pugila cu ideile dinamită."</em><br><br>Numărul mai include: F. Casavola (atmosferele cromatice ale muzicii), Farfa (plastică / Angelo Maino), Corneliu Mihăilescu — <em>Coșarul</em>, emblemă a „omului-mașinărie". Fuziunea om-mașină evocă picturile lui Fernand Léger (<em>Two Figures with Dog</em>, 1920) și mecanomorfismele lui Francis Picabia, diferența rezidând în tensiunea ontologică românească: entuziasmul tehnologic traversat de ambivalență.<br><br>Reactualizarea manifestului din 1909 confirmă „receptarea întârziată" — Etapa a II-a (Drogoreanu).',
+    prompt: 'Ce semnifică faptul că numărul 12 din Integral (1927) reactualizează manifestul marinettian din 1909?'
+  }
+};
+
+function showDetail(key) {
+  const d = data[key];
+  const panel = document.getElementById('detail-panel');
+  document.getElementById('detail-title').textContent = d.title;
+  const badge = document.getElementById('detail-badge');
+  badge.textContent = d.badge;
+  badge.className = 'badge ' + d.badgeClass;
+  document.getElementById('detail-source').innerHTML = '<strong>Surse:</strong> ' + d.source;
+  document.getElementById('detail-body').innerHTML = d.body;
+  const actions = document.getElementById('detail-actions');
+  actions.innerHTML = '';
+  const btn = document.createElement('button');
+  btn.textContent = 'Aprofundează ↗';
+  btn.onclick = () => sendPrompt(d.prompt);
+  actions.appendChild(btn);
+  panel.style.display = 'block';
+  panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+}
+</script>
